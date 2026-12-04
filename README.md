@@ -4,7 +4,7 @@ This repository distributes the current experimental Remon Android TV build for 
 
 ## Current release
 
-- Version: `0.2.5-alpha`
+- Version: `0.2.6-alpha`
 - Main package: `dev.melvildewey.tv`
 - Optional quick-overlay package: `remon.quick`
 - Minimum Android version: Android 8.0 (API 26)
