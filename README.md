@@ -1,20 +1,22 @@
-# Remon for Google TV — alpha test build
+# Remon for Google TV
 
-This repository distributes the current experimental Remon Android TV build for supervised testing.
+This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.6-alpha`
-- Main package: `dev.melvildewey.tv`
-- Optional quick-overlay package: `remon.quick`
+- Version: `0.2.7`
+- Main package: `app.remon.tv`
+- Optional standalone quick-overlay package: `app.remon.quick`
 - Minimum Android version: Android 8.0 (API 26)
-- Native ABI: `armeabi-v7a`
+- Native ABIs: `armeabi-v7a`, `arm64-v8a`
 
-Remon is an alpha prototype. Typed commands and Google TV keyboard dictation work, but direct live
-speech capture from the Google TV remote is not yet operational. Do not treat this build as a
-production assistant.
+The main APK includes both the full Remon chat launcher and the Remon Quick launcher. On first run,
+Remon guides the user through app preferences and downloads its verified local model separately.
+The model is not bundled in the APK. Typed commands and Google TV keyboard dictation work; direct
+remote-microphone capture is not claimed operational on every device.
 
-The main and quick-overlay packages are separate APKs. Install the main APK first. Install Remon
-Quick only when a separate launcher/star-button target is wanted.
+Existing `0.2.6-alpha` installations use a different package and debug signing identity, so Android
+will install 0.2.7 alongside them rather than as an in-place upgrade. Do not uninstall the alpha
+until any wanted local data has been migrated.
 
 Release files and their SHA-256 checksums are published on the GitHub release page.
