@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.10`
+- Version: `0.2.11`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Minimum Android version: Android 8.0 (API 26)
@@ -14,6 +14,10 @@ The main APK includes both the full Remon chat launcher and the Remon Quick laun
 Remon guides the user through app preferences and downloads its verified local model separately.
 The model is not bundled in the APK. Typed commands and Google TV keyboard dictation work; direct
 remote-microphone capture is not claimed operational on every device.
+
+Version 0.2.11 makes the full Remon chat the primary TV launcher, keeps Remon Quick available for
+the star-button/assistant shortcut, adds title-similarity recommendations, and improves visible
+D-pad focus, navigation feedback and safe-screen layout in the recommendation library.
 
 Existing `0.2.6-alpha` installations use a different package and debug signing identity, so Android
 will install 0.2.7 alongside them rather than as an in-place upgrade. Do not uninstall the alpha
