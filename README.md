@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.12`
+- Version: `0.2.13`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Minimum Android version: Android 8.0 (API 26)
@@ -19,11 +19,15 @@ Version 0.2.11 makes the full Remon chat the primary TV launcher, keeps Remon Qu
 the star-button/assistant shortcut, adds title-similarity recommendations, and improves visible
 D-pad focus, navigation feedback and safe-screen layout in the recommendation library.
 
-Version 0.2.12 repairs the first-run flow, adds highly visible TV focus throughout setup and Home,
-makes the verified local-model download the first setup stage, preserves completed setup and the
-model across upgrades, and adds a tested typed channel-playback handoff for compatible OpenTV builds.
+Version 0.2.13 replaces the horizontal launcher shelf with a vertical icon grid, separates Ask
+Remon, Movies and TV Shows, adds in-screen recommendation refinement and improves title-similarity
+ranking. It also expands natural OpenTV commands such as “put on Triton Poker” and “put on a comedy
+channel”, verifies Home selection instead of assuming it worked, and publishes a matching standalone
+Remon Quick package for the star-button shortcut.
 
 Stable latest-APK URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon.apk`
+
+Stable Remon Quick URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon-quick.apk`
 
 Existing `0.2.6-alpha` installations use a different package and debug signing identity, so Android
 will install 0.2.7 alongside them rather than as an in-place upgrade. Do not uninstall the alpha
