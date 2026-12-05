@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.9`
+- Version: `0.2.10`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Minimum Android version: Android 8.0 (API 26)
@@ -22,5 +22,6 @@ until any wanted local data has been migrated.
 Release files and their SHA-256 checksums are published on the GitHub release page.
 
 Remon checks its signed public release channel and opens the official release page when an update is
-available. The portable build does not request package-install, microphone, usage-history, storage,
-location, contacts or account permissions. Android remains responsible for approving sideloads.
+available. The portable build does not request package-install, microphone, notification-listener,
+usage-history, storage, location, contacts or account permissions. Android remains responsible for
+approving sideloads.
