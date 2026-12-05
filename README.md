@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.13`
+- Version: `0.2.14`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Minimum Android version: Android 8.0 (API 26)
@@ -24,6 +24,12 @@ Remon, Movies and TV Shows, adds in-screen recommendation refinement and improve
 ranking. It also expands natural OpenTV commands such as “put on Triton Poker” and “put on a comedy
 channel”, verifies Home selection instead of assuming it worked, and publishes a matching standalone
 Remon Quick package for the star-button shortcut.
+
+Version 0.2.14 adds BingeCat-backed discovery and natural-language recommendation search, refreshes
+the launcher with an image-led television layout, and places Movies, TV Shows, Sports and Music in a
+dedicated Browse row. Updates and system shortcuts now live behind the top-right settings menu.
+Private BingeCat profile links remain in per-device private storage and are never bundled into the
+public APK.
 
 Stable latest-APK URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon.apk`
 
