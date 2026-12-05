@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.14`
+- Version: `0.2.15`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Minimum Android version: Android 8.0 (API 26)
@@ -30,6 +30,12 @@ the launcher with an image-led television layout, and places Movies, TV Shows, S
 dedicated Browse row. Updates and system shortcuts now live behind the top-right settings menu.
 Private BingeCat profile links remain in per-device private storage and are never bundled into the
 public APK.
+
+Version 0.2.15 repairs Remon Quick with an explicit remote-focusable Send action and clearer failure
+handling. Ordinary controls and entertainment requests now avoid repeatedly loading the large local
+model, making chat materially faster; the slower offline model remains available through an explicit
+`ask local AI` request. The dark, artwork-led launcher, chat and quick prompt now share one cinematic
+TV visual system, and broader phrases such as “what should I watch?” route directly to discovery.
 
 Stable latest-APK URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon.apk`
 
