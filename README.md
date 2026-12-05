@@ -4,9 +4,10 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.17`
+- Version: `0.2.18`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
+- Optional secure phone-input package: `app.remon.phone`
 - Minimum Android version: Android 8.0 (API 26)
 - Native ABIs: `armeabi-v7a`, `arm64-v8a`
 
@@ -50,9 +51,17 @@ optional encrypted Remon Phone companion for entering private BingeCat configura
 short-lived local QR session with explicit approval on the TV. Existing per-device configuration,
 history, downloaded models and BingeCat settings are retained by an in-place update.
 
+Version 0.2.18 adds supported and reversible Android Home-role setup, versioned foreground OpenTV
+channel commands, reusable encrypted Remon Phone pairing, a shared BingeCat discovery path for
+Movies and TV Shows, and a first-class bilingual Music section with channels, artists, playlists,
+concerts and favourites. Update controls now resolve the intended Main, Quick or Phone APK and
+continue into the verified installation flow.
+
 Stable latest-APK URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon.apk`
 
 Stable Remon Quick URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon-quick.apk`
+
+Stable Remon Phone URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon-phone.apk`
 
 Existing `0.2.6-alpha` installations use a different package and debug signing identity, so Android
 will install 0.2.7 alongside them rather than as an in-place upgrade. Do not uninstall the alpha
