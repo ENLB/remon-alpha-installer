@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.16`
+- Version: `0.2.17`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Minimum Android version: Android 8.0 (API 26)
@@ -43,6 +43,13 @@ playback phrasing, and sends complete discovery prompts to BingeCat-assisted sea
 screen now opens the stable latest APK directly instead of relying on a potentially cached Downloader
 code.
 
+Version 0.2.17 improves polite and typo-tolerant app commands, verifies SmartTube and OpenTV
+channel routing on a Google TV Streamer, adds private scrubbed failure diagnostics, and introduces
+signed in-app APK verification before Android shows its installation confirmation. It also adds an
+optional encrypted Remon Phone companion for entering private BingeCat configuration through a
+short-lived local QR session with explicit approval on the TV. Existing per-device configuration,
+history, downloaded models and BingeCat settings are retained by an in-place update.
+
 Stable latest-APK URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon.apk`
 
 Stable Remon Quick URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon-quick.apk`
@@ -53,7 +60,8 @@ until any wanted local data has been migrated.
 
 Release files and their SHA-256 checksums are published on the GitHub release page.
 
-Remon checks its signed public release channel and opens the official release page when an update is
-available. The portable build does not request package-install, microphone, notification-listener,
-usage-history, storage, location, contacts or account permissions. Android remains responsible for
-approving sideloads.
+Remon checks its signed public release channel, downloads only an APK whose hash, package, newer
+version and signing certificate all match the release, and then asks Android to show the normal
+installation confirmation. Remon requests Android's “install unknown apps” capability for this
+user-confirmed updater; it does not silently install releases. It does not request contacts,
+location, account, storage, notification-listener or usage-history access.
