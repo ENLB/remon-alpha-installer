@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.18`
+- Version: `0.2.19`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Optional secure phone-input package: `app.remon.phone`
@@ -56,6 +56,12 @@ channel commands, reusable encrypted Remon Phone pairing, a shared BingeCat disc
 Movies and TV Shows, and a first-class bilingual Music section with channels, artists, playlists,
 concerts and favourites. Update controls now resolve the intended Main, Quick or Phone APK and
 continue into the verified installation flow.
+
+Version 0.2.19 replaces shallow browse buttons with substantial Movies, TV Shows, Sports and Music
+departments. It adds dedicated searchable categories, BingeCat/Cinemeta discovery, sourced live and
+upcoming sports information in Sydney time, a readable bilingual music catalogue and a version-aware
+installed-app capability screen. The ordinary TV entry now opens Remon Home unambiguously; the
+separately signed Remon Quick package remains the compact overlay target.
 
 Stable latest-APK URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon.apk`
 
