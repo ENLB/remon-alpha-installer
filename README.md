@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.27`
+- Version: `0.2.28`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Optional secure phone-input package: `app.remon.phone`
@@ -76,6 +76,13 @@ shows”, “the second one”, “where can I watch it?” and “play it on St
 fall back to the on-device model, while deterministic app and channel commands remain on the fast
 path. A visible Cancel action stops an active turn before late dispatch, and the chat settings action
 no longer clips at the tested 1080p TV layout.
+
+Version 0.2.28 adds an evidence-led application resolver that combines TV and ordinary Android
+launchers and recognises verified aliases without inventing installed apps. Current-information
+questions now use a bounded public source, show the source and retrieval time, and decline to guess
+when no supported answer is available. Metrolist playback uses its exported Android MediaBrowser
+service and a standard media-session play-from-search request rather than a guessed private route.
+The release preserves the existing package identities, signing key, model, history and preferences.
 
 Stable latest-APK URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon.apk`
 
