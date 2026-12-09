@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.29`
+- Version: `0.2.32`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Optional secure phone-input package: `app.remon.phone`
@@ -94,6 +94,13 @@ Version 0.2.31 restores the exact Remon 0.2.17 focused-editor/Google TV LatinIME
 in both Chat and Quick after later experimental voice paths failed owner testing. It also adds
 embedded GGUF chat-template handling for controlled LFM3 candidate evaluation while retaining the
 existing production model for rollback. Physical remote speech remains an explicit acceptance test.
+
+Version 0.2.32 preserves that focused-editor voice route after owner-confirmed physical speech tests
+in both Main and Quick, activates the separately downloaded OrcaRouter LFM3-1.7B Mix-4bit model as
+Remon's local default, and repairs its direct-answer template so bounded responses are visible rather
+than consumed by a thinking block. It also adds a Wikipedia-backed fallback for current-information
+research when DuckDuckGo has no usable instant answer. The previous local model remains on-device for
+rollback; neither model is bundled into the APK.
 
 Stable latest-APK URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon.apk`
 
