@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.28`
+- Version: `0.2.29`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Optional secure phone-input package: `app.remon.phone`
@@ -83,6 +83,12 @@ questions now use a bounded public source, show the source and retrieval time, a
 when no supported answer is available. Metrolist playback uses its exported Android MediaBrowser
 service and a standard media-session play-from-search request rather than a guessed private route.
 The release preserves the existing package identities, signing key, model, history and preferences.
+
+Version 0.2.29 repairs Dictate on the reference Google TV Streamer. The control now launches the
+installed TV voice-input activity through Android's public speech-recognition contract and returns
+the recognised transcript to Remon's composer. It does not replace the global Assistant or disable
+ordinary keyboard input. Device testing confirmed an active, unsilenced 16 kHz voice-recognition
+recording from the TV speech stack.
 
 Stable latest-APK URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon.apk`
 
