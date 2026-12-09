@@ -90,6 +90,11 @@ the recognised transcript to Remon's composer. It does not replace the global As
 ordinary keyboard input. Device testing confirmed an active, unsilenced 16 kHz voice-recognition
 recording from the TV speech stack.
 
+Version 0.2.31 restores the exact Remon 0.2.17 focused-editor/Google TV LatinIME microphone route
+in both Chat and Quick after later experimental voice paths failed owner testing. It also adds
+embedded GGUF chat-template handling for controlled LFM3 candidate evaluation while retaining the
+existing production model for rollback. Physical remote speech remains an explicit acceptance test.
+
 Stable latest-APK URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon.apk`
 
 Stable Remon Quick URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon-quick.apk`
