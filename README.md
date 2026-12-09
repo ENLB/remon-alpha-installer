@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.19`
+- Version: `0.2.22`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Optional secure phone-input package: `app.remon.phone`
@@ -62,6 +62,13 @@ departments. It adds dedicated searchable categories, BingeCat/Cinemeta discover
 upcoming sports information in Sydney time, a readable bilingual music catalogue and a version-aware
 installed-app capability screen. The ordinary TV entry now opens Remon Home unambiguously; the
 separately signed Remon Quick package remains the compact overlay target.
+
+Version 0.2.22 repairs the secure phone QR return and approval flow, adds truthful provider choices
+to content details, introduces a shared department navigation system, and adds a searchable
+XMLTV-backed Live TV guide that never fabricates schedules. It also includes optional reversible
+remote-key mapping for keys Android actually delivers to accessibility services. The public guide
+was stale during release QA, and physical phone/remote/provider playback checks remain explicitly
+owner-test pending.
 
 Stable latest-APK URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon.apk`
 
