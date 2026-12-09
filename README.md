@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.22`
+- Version: `0.2.27`
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Optional secure phone-input package: `app.remon.phone`
@@ -70,6 +70,13 @@ remote-key mapping for keys Android actually delivers to accessibility services.
 was stale during release QA, and physical phone/remote/provider playback checks remain explicitly
 owner-test pending.
 
+Version 0.2.27 adds a versioned, persistent conversation snapshot shared by Ask Remon and Remon
+Quick. Similar-title results now retain canonical identity across follow-ups such as “only TV
+shows”, “the second one”, “where can I watch it?” and “play it on Stremio”. Ordinary questions can
+fall back to the on-device model, while deterministic app and channel commands remain on the fast
+path. A visible Cancel action stops an active turn before late dispatch, and the chat settings action
+no longer clips at the tested 1080p TV layout.
+
 Stable latest-APK URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon.apk`
 
 Stable Remon Quick URL: `https://github.com/ENLB/remon-alpha-installer/releases/latest/download/remon-quick.apk`
@@ -82,8 +89,7 @@ until any wanted local data has been migrated.
 
 Release files and their SHA-256 checksums are published on the GitHub release page.
 
-Remon checks its signed public release channel, downloads only an APK whose hash, package, newer
-version and signing certificate all match the release, and then asks Android to show the normal
-installation confirmation. Remon requests Android's “install unknown apps” capability for this
-user-confirmed updater; it does not silently install releases. It does not request contacts,
+Remon checks its signed public release channel and opens the stable release download through the
+system-supported installation flow; it does not silently install releases or request the package
+installer permission. It does not request contacts,
 location, account, storage, notification-listener or usage-history access.
