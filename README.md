@@ -4,7 +4,7 @@ This repository distributes the signed Remon Android TV release.
 
 ## Current release
 
-- Version: `0.2.33`
+- Version: `0.2.34` (interim technical handover release)
 - Main package: `app.remon.tv`
 - Optional standalone quick-overlay package: `app.remon.quick`
 - Optional secure phone-input package: `app.remon.phone`
@@ -102,7 +102,9 @@ than consumed by a thinking block. It also adds a Wikipedia-backed fallback for 
 research when DuckDuckGo has no usable instant answer. The previous local model remains on-device for
 rollback; neither model is bundled into the APK.
 
-Version 0.2.33 replaces the slow LFM3 default with the anonymously downloadable, digest-pinned
+Version 0.2.34 preserves the owner-verified Google TV keyboard dictation path and the protected
+local-model baseline for transfer to miniGP. It is an interim technical handover release, not a
+claim that the full product programme is complete. Version 0.2.33 replaced the slow LFM3 default with the anonymously downloadable, digest-pinned
 `Huihui-Qwen3.5-0.8B-abliterated.Q4_K_M` model. Downloads resume, verify the exact 527,503,840-byte
 artifact and install atomically before activation. The accepted DTV baseline decoded at 3.43–3.51
 tokens/second, and shorter production prompting reduces prefill without changing the deterministic
